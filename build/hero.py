@@ -102,12 +102,6 @@ def hero(name, w, h, m, lines, size, y, lead, sub, sub_size, sub_y, pipe, head):
     save(name, svg(w, h, "Eli Celino: from blank repo to paying customer", DESC, ld + hd + pd, css, lb + dust(w, h, w / 2, 90) + top + hb_ + f'<g class="s">{subs}</g>' + pb))
 
 
-hero("hero.svg", 1280, 620, 64, [["From", "code", "blank", "repo"], ["to", "paying", "buy", "customer."]], 110, 214, 106,
-     ["I build funnels, AI apps and automations for founders, run the Meta ads that", "fill them, and wire the tracking that proves they sell."], 25, 384, (160, 192, 506, 76, 18), 68)
-hero("hero-mobile.svg", 720, 850, 48, [["From", "blank", "repo"], ["to", "paying", "buy"], ["customer."]], 86, 206, 86,
-     ["I build funnels, AI apps and automations", "for founders, run the Meta ads that fill", "them, and wire the tracking that proves", "they sell."], 32, 456, (92, 107.2, 736, 74, None), 72)
-
-
 def numbers(name, w, h, cols, size, lab, stats):
     ld, lb = light(w, h, w * .5)
     cw, rows, body = (w - 96) / cols, -(-len(stats) // cols), ""
@@ -126,12 +120,6 @@ def numbers(name, w, h, cols, size, lab, stats):
     save(name, svg(w, h, "Results", "; ".join(" ".join(s) for s in stats), ld, css, lb + dust(w, h, w * .5, 34, 5) + body))
 
 
-STATS = [("2,500+", "leads captured by funnels", "and apps I built"), ("2.6x", "real leads a day on", "the same ad budget"),
-         ("700+", "AI videos rendered by", "one app I built"), ("16x", "more visitors reaching", "the order form")]
-numbers("numbers.svg", 1280, 220, 4, 66, 20, STATS)
-numbers("numbers-mobile.svg", 720, 460, 2, 78, 23, STATS)
-
-
 def button(name, label, primary=False):
     fs, h = 24, 64
     w = round(width(label, fs, wght=600) + 72)
@@ -141,6 +129,15 @@ def button(name, label, primary=False):
     save(name, f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img"><title>{label}</title><style>{css}</style><rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="{h / 2 - 1}" {fill}/>{glow}{text(label, w / 2, h / 2 + fs * .34, fs, NIGHT if primary else INK, "middle", wght=600)}</svg>\n')
 
 
-button("btn-site.svg", "See the work", True)
-button("btn-linkedin.svg", "LinkedIn")
-button("btn-email.svg", "Email me")
+if __name__ == "__main__":
+    hero("hero.svg", 1280, 620, 64, [["From", "code", "blank", "repo"], ["to", "paying", "buy", "customer."]], 110, 214, 106,
+         ["I build funnels, AI apps and automations for founders, run the Meta ads that", "fill them, and wire the tracking that proves they sell."], 25, 384, (160, 192, 506, 76, 18), 68)
+    hero("hero-mobile.svg", 720, 850, 48, [["From", "blank", "repo"], ["to", "paying", "buy"], ["customer."]], 86, 206, 86,
+         ["I build funnels, AI apps and automations", "for founders, run the Meta ads that fill", "them, and wire the tracking that proves", "they sell."], 32, 456, (92, 107.2, 736, 74, None), 72)
+    STATS = [("2,500+", "leads captured by funnels", "and apps I built"), ("2.6x", "real leads a day on", "the same ad budget"),
+             ("700+", "AI videos rendered by", "one app I built"), ("16x", "more visitors reaching", "the order form")]
+    numbers("numbers.svg", 1280, 220, 4, 66, 20, STATS)
+    numbers("numbers-mobile.svg", 720, 460, 2, 78, 23, STATS)
+    button("btn-site.svg", "See the work", True)
+    button("btn-linkedin.svg", "LinkedIn")
+    button("btn-email.svg", "Email me")

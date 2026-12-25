@@ -18,6 +18,18 @@ I'm **Eli Celino** (Eliah Joseph Celino), a lead developer and media buyer for f
   <img src="assets/numbers.svg" width="100%" alt="2,500+ leads captured by funnels and apps I built. 2.6x real leads a day on the same ad budget. 700+ AI videos rendered by one app I built. 16x more visitors reaching the order form.">
 </picture>
 
+## Tools I give away
+
+<p align="center">
+  <a href="https://www.elicelino.com/copycat"><img src="assets/tool-copycat.svg" width="49%" alt="Copy Cat. Copy what works, not the words. Finds what wins in your market and helps you build yours."></a>
+  <a href="https://www.elicelino.com/firstcut"><img src="assets/tool-firstcut.svg" width="49%" alt="First Cut. Idea in, first cut out. An idea and a reference in, a finished post out."></a>
+</p>
+
+Two free plugins for Claude Code and Codex, built for my own client work. The code opens here soon.
+
+- **[Copy Cat](https://www.elicelino.com/copycat)** finds the pages and ads already working in your market, explains why, and helps you build your own version. It checks every sentence against the source, so nothing of theirs ends up in yours.
+- **[First Cut](https://www.elicelino.com/firstcut)** turns an idea, a style and a reference into a finished reel, ad or carousel in your brand. It looks at its own frames and fixes what's wrong before you see it.
+
 ## Selected work
 
 <p align="center">
