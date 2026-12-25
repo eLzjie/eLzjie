@@ -1,0 +1,24 @@
+# Redraws assets/signal.svg once a day from the public contribution calendar.
+name: signal
+on:
+  schedule:
+    - cron: "17 18 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node --test build/signal.test.mjs
+      - run: node build/signal.mjs
+      - run: |
+          git diff --quiet assets && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: redraw the signal"
+          git push
