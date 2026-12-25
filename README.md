@@ -25,10 +25,10 @@ I'm **Eli Celino** (Eliah Joseph Celino), a lead developer and media buyer for f
   <a href="https://www.elicelino.com/firstcut"><img src="assets/tool-firstcut.svg" width="49%" alt="First Cut. Idea in, first cut out. An idea and a reference in, a finished post out."></a>
 </p>
 
-Two free plugins for Claude Code and Codex, built for my own client work. The code opens here soon.
+Two free, open source plugins for Claude Code and Codex, built for my own client work.
 
-- **[Copy Cat](https://www.elicelino.com/copycat)** finds the pages and ads already working in your market, explains why, and helps you build your own version. It checks every sentence against the source, so nothing of theirs ends up in yours.
-- **[First Cut](https://www.elicelino.com/firstcut)** turns an idea, a style and a reference into a finished reel, ad or carousel in your brand. It looks at its own frames and fixes what's wrong before you see it.
+- **[Copy Cat](https://github.com/eLzjie/copy-cat)** finds the pages and ads already working in your market, explains why, and helps you build your own version. It checks every sentence against the source, so nothing of theirs ends up in yours.
+- **[First Cut](https://github.com/eLzjie/first-cut)** turns an idea, a style and a reference into a finished reel, ad or carousel in your brand. It looks at its own frames and fixes what's wrong before you see it.
 
 ## Selected work
 
